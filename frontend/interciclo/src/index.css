@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+.mensaje-error {
+  color: #dc2626;
+}
